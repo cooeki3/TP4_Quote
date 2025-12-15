@@ -28,7 +28,7 @@ gsap.registerPlugin(useGSAP, ScrollTrigger, GSDevTools, SplitText, CustomEase);
 
 const Animation = ({ projects }) => {
   const played = useRef(false);
-  const { changeSource, play } = useAudio(false);
+  // const { changeSource, play } = useAudio(false);
   const tl = useRef();
 
   const text1Ref = useRef();
@@ -130,9 +130,9 @@ const Animation = ({ projects }) => {
         "<"
       );
 
-      tl.current.call(() => {
-        changeSource("/audio/projet_quote.wav", true);
-      });
+      // tl.current.call(() => {
+      //   changeSource("/audio/projet_quote.wav", true);
+      // });
 
       tl.current.set(
         ".citation-container",
